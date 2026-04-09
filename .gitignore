@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.spec.bak
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyInstaller output
+dist/
+build/
+*.manifest
+
+# Inno Setup output (large installer binaries)
+installer/Output/
+
+# Downloaded model files (large binaries — stored in %APPDATA%)
+resources/ffmpeg/ffmpeg.exe
+resources/ffmpeg/ffprobe.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.claude
+CLAUDE.md
